@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.idat.mytripjournal.ui.home.HomeFragment"
+        android:label="Home" />
+    <fragment
+        android:id="@+id/tripsFragment"
+        android:name="com.idat.mytripjournal.ui.trips.TripsFragment"
+        android:label="Mis viajes"/>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.idat.mytripjournal.ui.profile.ProfileFragment"
+        android:label="Perfil" />
+    <fragment
+        android:id="@+id/addEditTripFragment"
+        android:name="com.idat.mytripjournal.ui.trips.AddEditTripFragment"
+        android:label="Viaje" />
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.idat.mytripjournal.ui.map.MapFragment"
+        android:label="Mapa"/>
+
+</navigation>
